@@ -119,4 +119,4 @@ Load `Netflix_Clean_Data.xlsx` (sheet `Data`) with *Get Data > Excel*. It alread
 - Possible improvements: TF-IDF on the title text, genre information without the leaking keywords, and probability calibration.
 
 ## Author
-Your Name | [LinkedIn](https://linkedin.com/in/your-profile) | [GitHub](https://github.com/your-username)
+Yousef madin | [LinkedIn](https://www.linkedin.com/in/yousef-madin-a902a8372?utm_source=share_via&utm_content=profile&utm_medium=member_android) | [GitHub](https://github.com/yousef99code)
